@@ -1,0 +1,32 @@
+body { margin: 0; background: #e9ddbd; color: #2b211c; font-family: 'Neucha', sans-serif; font-size: 18px; }
+h1, h2 { margin: 0 0 .4em; font-weight: 400; }
+button, input, select, .file { font: inherit; }
+button, .file { background: #f6ecd2; border: 2px solid #2b211c; border-radius: 4px 9px; padding: .2em .8em; cursor: pointer; box-shadow: 2px 2px 0 #2b211c; }
+button:disabled { opacity: .4; cursor: default; }
+button.primary, nav button.on { background: #c2382f; color: #fff; }
+.login { max-width: 320px; margin: 15vh auto; display: flex; flex-direction: column; gap: .7em; }
+.login input { padding: .4em; }
+.error { color: #c2382f; }
+.admin header { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: .7em; align-items: center; background: #1f5c43; color: #fff; padding: .6em 1em; }
+.admin header h1 { margin: 0 auto 0 0; }
+.admin header button { color: #2b211c; }
+.admin header button.primary { color: #fff; }
+.dirty { color: #ffd23f; }
+.message { margin: .4em 1em; min-height: 1.2em; }
+nav { display: flex; flex-wrap: wrap; gap: .5em; padding: 0 1em 1em; }
+main { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(430px, 100%), 1fr)); gap: 1em; padding: 0 1em 3em; }
+section { background: #f6ecd2; border: 2px solid #2b211c; border-radius: 6px; padding: .8em 1em; overflow-x: auto; }
+section.wide { grid-column: 1 / -1; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 1em; padding: .25em 0; border-bottom: 1px dashed #0002; }
+.row.changed { background: #ffe9a8; }
+textarea { width: 100%; font-family: monospace; font-size: 14px; }
+small { display: block; opacity: .6; font-size: .75em; }
+.num { display: flex; gap: .5em; align-items: center; }
+input[type=number] { width: 5.2em; }
+input[type=range] { width: 130px; accent-color: #c2382f; }
+table { width: 100%; border-collapse: collapse; margin-bottom: .6em; }
+td, th { border-bottom: 1px solid #0002; padding: .25em .4em; text-align: left; vertical-align: middle; }
+.warn { color: #a32a22; }
+.buttons { display: flex; flex-wrap: wrap; gap: .4em; }
+.preview { display: block; width: calc(100% - 2em); height: 55vh; margin: 0 1em 1em; border: 3px solid #2b211c; }
+@media (max-width: 600px) { input[type=range] { width: 70px; } }
