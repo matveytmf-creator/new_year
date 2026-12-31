@@ -1,0 +1,839 @@
+{
+ "meow": {
+  "folder": "cats",
+  "files": [
+   "sounds/cats/meow_0.mp3",
+   "sounds/cats/meow_1.mp3",
+   "sounds/cats/meow_2.mp3",
+   "sounds/cats/meow_3.mp3"
+  ]
+ },
+ "meowLoud": {
+  "folder": "cats",
+  "files": [
+   "sounds/cats/meowLoud_0.mp3",
+   "sounds/cats/meowLoud_1.mp3",
+   "sounds/cats/meowLoud_2.mp3",
+   "sounds/cats/meowLoud_3.mp3"
+  ]
+ },
+ "purr": {
+  "folder": "cats",
+  "files": [
+   "sounds/cats/purr_0.mp3",
+   "sounds/cats/purr_1.mp3",
+   "sounds/cats/purr_2.mp3"
+  ]
+ },
+ "hiss": {
+  "folder": "cats",
+  "files": [
+   "sounds/cats/hiss_0.mp3"
+  ]
+ },
+ "catGrumble": {
+  "folder": "cats",
+  "files": [
+   "sounds/cats/catGrumble_0.mp3",
+   "sounds/cats/catGrumble_1.mp3"
+  ]
+ },
+ "catPlay": {
+  "folder": "cats",
+  "files": [
+   "sounds/cats/catPlay_0.mp3",
+   "sounds/cats/catPlay_1.mp3"
+  ]
+ },
+ "catScare": {
+  "folder": "cats",
+  "files": [
+   "sounds/cats/catScare_0.mp3",
+   "sounds/cats/catScare_1.mp3"
+  ]
+ },
+ "catSleep": {
+  "folder": "cats",
+  "files": [
+   "sounds/cats/catSleep_0.mp3"
+  ]
+ },
+ "catYawn": {
+  "folder": "cats",
+  "files": [
+   "sounds/cats/catYawn_0.mp3"
+  ]
+ },
+ "catRun": {
+  "folder": "cats",
+  "files": [
+   "sounds/cats/catRun_0.mp3"
+  ]
+ },
+ "catJump": {
+  "folder": "cats",
+  "files": [
+   "sounds/cats/catJump_0.mp3",
+   "sounds/cats/catJump_1.mp3"
+  ]
+ },
+ "catKnock": {
+  "folder": "cats",
+  "files": [
+   "sounds/cats/catKnock_0.mp3"
+  ]
+ },
+ "squeak": {
+  "folder": "mouse",
+  "files": [
+   "sounds/mouse/squeak_0.mp3"
+  ]
+ },
+ "squeak2": {
+  "folder": "mouse",
+  "files": [
+   "sounds/mouse/squeak2_0.mp3",
+   "sounds/mouse/squeak2_1.mp3"
+  ]
+ },
+ "scurry": {
+  "folder": "mouse",
+  "files": [
+   "sounds/mouse/scurry_0.mp3"
+  ]
+ },
+ "mouseRustle": {
+  "folder": "mouse",
+  "files": [
+   "sounds/mouse/mouseRustle_0.mp3"
+  ]
+ },
+ "sigh": {
+  "folder": "characters",
+  "files": [
+   "sounds/characters/sigh_0.mp3",
+   "sounds/characters/sigh_1.mp3"
+  ]
+ },
+ "gasp": {
+  "folder": "characters",
+  "files": [
+   "sounds/characters/gasp_0.mp3"
+  ]
+ },
+ "laugh": {
+  "folder": "characters",
+  "files": [
+   "sounds/characters/laugh_0.mp3",
+   "sounds/characters/laugh_1.mp3"
+  ]
+ },
+ "ouch": {
+  "folder": "characters",
+  "files": [
+   "sounds/characters/ouch_0.mp3"
+  ]
+ },
+ "pant": {
+  "folder": "characters",
+  "files": [
+   "sounds/characters/pant_0.mp3"
+  ]
+ },
+ "yawn": {
+  "folder": "characters",
+  "files": [
+   "sounds/characters/yawn_0.mp3"
+  ]
+ },
+ "grumble": {
+  "folder": "characters",
+  "files": [
+   "sounds/characters/grumble_0.mp3",
+   "sounds/characters/grumble_1.mp3"
+  ]
+ },
+ "sneeze": {
+  "folder": "characters",
+  "files": [
+   "sounds/characters/sneeze_0.mp3",
+   "sounds/characters/sneeze_1.mp3"
+  ]
+ },
+ "snore": {
+  "folder": "characters",
+  "files": [
+   "sounds/characters/snore_0.mp3",
+   "sounds/characters/snore_1.mp3"
+  ]
+ },
+ "kids": {
+  "folder": "characters",
+  "files": [
+   "sounds/characters/kids_0.mp3",
+   "sounds/characters/kids_1.mp3"
+  ]
+ },
+ "applause": {
+  "folder": "scenes",
+  "files": [
+   "sounds/scenes/applause_0.mp3",
+   "sounds/scenes/applause_1.mp3"
+  ]
+ },
+ "cheer": {
+  "folder": "scenes",
+  "files": [
+   "sounds/scenes/cheer_0.mp3",
+   "sounds/scenes/cheer_1.mp3"
+  ]
+ },
+ "step_wood": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/step_wood_0.mp3",
+   "sounds/foley/step_wood_1.mp3",
+   "sounds/foley/step_wood_2.mp3",
+   "sounds/foley/step_wood_3.mp3"
+  ]
+ },
+ "step_tile": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/step_tile_0.mp3",
+   "sounds/foley/step_tile_1.mp3",
+   "sounds/foley/step_tile_2.mp3"
+  ]
+ },
+ "step_carpet": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/step_carpet_0.mp3",
+   "sounds/foley/step_carpet_1.mp3"
+  ]
+ },
+ "stomp": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/stomp_0.mp3",
+   "sounds/foley/stomp_1.mp3",
+   "sounds/foley/stomp_2.mp3"
+  ]
+ },
+ "slide": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/slide_0.mp3"
+  ]
+ },
+ "bump": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/bump_0.mp3",
+   "sounds/foley/bump_1.mp3",
+   "sounds/foley/bump_2.mp3"
+  ]
+ },
+ "fall": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/fall_0.mp3",
+   "sounds/foley/fall_1.mp3"
+  ]
+ },
+ "thud": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/thud_0.mp3",
+   "sounds/foley/thud_1.mp3"
+  ]
+ },
+ "toe": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/toe_0.mp3"
+  ]
+ },
+ "kick": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/kick_0.mp3"
+  ]
+ },
+ "knock": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/knock_0.mp3"
+  ]
+ },
+ "radiator": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/radiator_0.mp3",
+   "sounds/foley/radiator_1.mp3",
+   "sounds/foley/radiator_2.mp3"
+  ]
+ },
+ "rollingPin": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/rollingPin_0.mp3"
+  ]
+ },
+ "clatter": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/clatter_0.mp3",
+   "sounds/foley/clatter_1.mp3",
+   "sounds/foley/clatter_2.mp3"
+  ]
+ },
+ "treeFall": {
+  "folder": "scenes",
+  "files": [
+   "sounds/scenes/treeFall_0.mp3"
+  ]
+ },
+ "glass": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/glass_0.mp3",
+   "sounds/foley/glass_1.mp3",
+   "sounds/foley/glass_2.mp3"
+  ]
+ },
+ "bauble": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/bauble_0.mp3",
+   "sounds/foley/bauble_1.mp3"
+  ]
+ },
+ "door": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/door_0.mp3",
+   "sounds/foley/door_1.mp3",
+   "sounds/foley/door_2.mp3"
+  ]
+ },
+ "cabinet": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/cabinet_0.mp3",
+   "sounds/foley/cabinet_1.mp3"
+  ]
+ },
+ "doorClose": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/doorClose_0.mp3",
+   "sounds/foley/doorClose_1.mp3"
+  ]
+ },
+ "creak": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/creak_0.mp3",
+   "sounds/foley/creak_1.mp3"
+  ]
+ },
+ "fridge": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/fridge_0.mp3",
+   "sounds/foley/fridge_1.mp3"
+  ]
+ },
+ "fridgeClose": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/fridgeClose_0.mp3"
+  ]
+ },
+ "hum": {
+  "folder": "ambience",
+  "files": [
+   "sounds/ambience/hum_0.mp3"
+  ]
+ },
+ "click": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/click_0.mp3",
+   "sounds/foley/click_1.mp3",
+   "sounds/foley/click_2.mp3"
+  ]
+ },
+ "uiClick": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/uiClick_0.mp3"
+  ]
+ },
+ "rustle": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/rustle_0.mp3",
+   "sounds/foley/rustle_1.mp3",
+   "sounds/foley/rustle_2.mp3"
+  ]
+ },
+ "paper": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/paper_0.mp3",
+   "sounds/foley/paper_1.mp3"
+  ]
+ },
+ "chop": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/chop_0.mp3"
+  ]
+ },
+ "stir": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/stir_0.mp3"
+  ]
+ },
+ "clink": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/clink_0.mp3",
+   "sounds/foley/clink_1.mp3",
+   "sounds/foley/clink_2.mp3"
+  ]
+ },
+ "plate": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/plate_0.mp3",
+   "sounds/foley/plate_1.mp3",
+   "sounds/foley/plate_2.mp3"
+  ]
+ },
+ "scrub": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/scrub_0.mp3"
+  ]
+ },
+ "water": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/water_0.mp3",
+   "sounds/foley/water_1.mp3"
+  ]
+ },
+ "bin": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/bin_0.mp3"
+  ]
+ },
+ "kettle": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/kettle_0.mp3"
+  ]
+ },
+ "microwave": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/microwave_0.mp3",
+   "sounds/foley/microwave_1.mp3"
+  ]
+ },
+ "beep": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/beep_0.mp3"
+  ]
+ },
+ "spring": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/spring_0.mp3",
+   "sounds/foley/spring_1.mp3",
+   "sounds/foley/spring_2.mp3"
+  ]
+ },
+ "boing": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/boing_0.mp3",
+   "sounds/foley/boing_1.mp3"
+  ]
+ },
+ "coin": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/coin_0.mp3",
+   "sounds/foley/coin_1.mp3"
+  ]
+ },
+ "whoosh": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/whoosh_0.mp3",
+   "sounds/foley/whoosh_1.mp3"
+  ]
+ },
+ "whistle": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/whistle_0.mp3"
+  ]
+ },
+ "squeakToy": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/squeakToy_0.mp3",
+   "sounds/foley/squeakToy_1.mp3"
+  ]
+ },
+ "pop": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/pop_0.mp3",
+   "sounds/foley/pop_1.mp3"
+  ]
+ },
+ "spray": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/spray_0.mp3",
+   "sounds/foley/spray_1.mp3"
+  ]
+ },
+ "bells": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/bells_0.mp3",
+   "sounds/foley/bells_1.mp3"
+  ]
+ },
+ "guitar": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/guitar_0.mp3"
+  ]
+ },
+ "drill": {
+  "folder": "ambience",
+  "files": [
+   "sounds/ambience/drill_0.mp3"
+  ]
+ },
+ "zap": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/zap_0.mp3"
+  ]
+ },
+ "buzz": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/buzz_0.mp3"
+  ]
+ },
+ "static": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/static_0.mp3"
+  ]
+ },
+ "tick": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/tick_0.mp3"
+  ]
+ },
+ "clockStrike": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/clockStrike_0.mp3"
+  ]
+ },
+ "gong": {
+  "folder": "scenes",
+  "files": [
+   "sounds/scenes/gong_0.mp3"
+  ]
+ },
+ "alarm": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/alarm_0.mp3"
+  ]
+ },
+ "notify": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/notify_0.mp3",
+   "sounds/foley/notify_1.mp3",
+   "sounds/foley/notify_2.mp3"
+  ]
+ },
+ "phoneRing": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/phoneRing_0.mp3"
+  ]
+ },
+ "shutter": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/shutter_0.mp3"
+  ]
+ },
+ "keys": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/keys_0.mp3"
+  ]
+ },
+ "radio": {
+  "folder": "ambience",
+  "files": [
+   "sounds/ambience/radio_0.mp3"
+  ]
+ },
+ "toyBell": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/toyBell_0.mp3"
+  ]
+ },
+ "musicBox": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/musicBox_0.mp3"
+  ]
+ },
+ "toilet": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/toilet_0.mp3",
+   "sounds/foley/toilet_1.mp3"
+  ]
+ },
+ "splash": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/splash_0.mp3"
+  ]
+ },
+ "doorbell": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/doorbell_0.mp3",
+   "sounds/foley/doorbell_1.mp3",
+   "sounds/foley/doorbell_2.mp3"
+  ]
+ },
+ "stairs": {
+  "folder": "ambience",
+  "files": [
+   "sounds/ambience/stairs_0.mp3"
+  ]
+ },
+ "choir": {
+  "folder": "ambience",
+  "files": [
+   "sounds/ambience/choir_0.mp3"
+  ]
+ },
+ "growl": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/growl_0.mp3"
+  ]
+ },
+ "crunch": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/crunch_0.mp3"
+  ]
+ },
+ "rocketStart": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/rocketStart_0.mp3"
+  ]
+ },
+ "rocketLoop": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/rocketLoop_0.mp3"
+  ]
+ },
+ "rocketStop": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/rocketStop_0.mp3"
+  ]
+ },
+ "recover": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/recover_0.mp3"
+  ]
+ },
+ "task": {
+  "folder": "foley",
+  "files": [
+   "sounds/foley/task_0.mp3"
+  ]
+ },
+ "win": {
+  "folder": "scenes",
+  "files": [
+   "sounds/scenes/win_0.mp3"
+  ]
+ },
+ "lose": {
+  "folder": "scenes",
+  "files": [
+   "sounds/scenes/lose_0.mp3"
+  ]
+ },
+ "street": {
+  "folder": "ambience",
+  "files": [
+   "sounds/ambience/street_0.mp3"
+  ]
+ },
+ "car": {
+  "folder": "ambience",
+  "files": [
+   "sounds/ambience/car_0.mp3",
+   "sounds/ambience/car_1.mp3"
+  ]
+ },
+ "carHorn": {
+  "folder": "ambience",
+  "files": [
+   "sounds/ambience/carHorn_0.mp3",
+   "sounds/ambience/carHorn_1.mp3"
+  ]
+ },
+ "voices": {
+  "folder": "ambience",
+  "files": [
+   "sounds/ambience/voices_0.mp3",
+   "sounds/ambience/voices_1.mp3"
+  ]
+ },
+ "fireworks": {
+  "folder": "ambience",
+  "files": [
+   "sounds/ambience/fireworks_0.mp3",
+   "sounds/ambience/fireworks_1.mp3",
+   "sounds/ambience/fireworks_2.mp3"
+  ]
+ },
+ "wind": {
+  "folder": "ambience",
+  "files": [
+   "sounds/ambience/wind_0.mp3"
+  ]
+ },
+ "dog": {
+  "folder": "ambience",
+  "files": [
+   "sounds/ambience/dog_0.mp3"
+  ]
+ },
+ "crickets": {
+  "folder": "memes",
+  "files": [
+   "sounds/memes/crickets_0.mp3"
+  ]
+ },
+ "neighborMusic": {
+  "folder": "ambience",
+  "files": [
+   "sounds/ambience/neighborMusic_0.mp3"
+  ]
+ },
+ "partyNoise": {
+  "folder": "ambience",
+  "files": [
+   "sounds/ambience/partyNoise_0.mp3"
+  ]
+ },
+ "memeSad": {
+  "folder": "memes",
+  "files": [
+   "sounds/memes/memeSad_0.mp3",
+   "sounds/memes/memeSad_1.mp3"
+  ]
+ },
+ "memeBonk": {
+  "folder": "memes",
+  "files": [
+   "sounds/memes/memeBonk_0.mp3",
+   "sounds/memes/memeBonk_1.mp3"
+  ]
+ },
+ "memeHorn": {
+  "folder": "memes",
+  "files": [
+   "sounds/memes/memeHorn_0.mp3",
+   "sounds/memes/memeHorn_1.mp3"
+  ]
+ },
+ "boom": {
+  "folder": "memes",
+  "files": [
+   "sounds/memes/boom_0.mp3"
+  ]
+ },
+ "scratch": {
+  "folder": "memes",
+  "files": [
+   "sounds/memes/scratch_0.mp3"
+  ]
+ },
+ "sting": {
+  "folder": "memes",
+  "files": [
+   "sounds/memes/sting_0.mp3",
+   "sounds/memes/sting_1.mp3"
+  ]
+ },
+ "drumroll": {
+  "folder": "memes",
+  "files": [
+   "sounds/memes/drumroll_0.mp3"
+  ]
+ },
+ "rimshot": {
+  "folder": "memes",
+  "files": [
+   "sounds/memes/rimshot_0.mp3"
+  ]
+ },
+ "partyHorn": {
+  "folder": "memes",
+  "files": [
+   "sounds/memes/partyHorn_0.mp3"
+  ]
+ },
+ "dazzle": {
+  "folder": "memes",
+  "files": [
+   "sounds/memes/dazzle_0.mp3"
+  ]
+ },
+ "gigachad": {
+  "folder": "scenes",
+  "files": [
+   "sounds/scenes/gigachad_0.mp3",
+   "sounds/scenes/gigachad_1.mp3"
+  ]
+ }
+}

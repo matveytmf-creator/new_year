@@ -1,0 +1,12 @@
+{
+  "_help": "Замена ресурсов без правки кода. Пути — относительно public/assets/. Для звуков укажите файл или список файлов (выбирается случайный).",
+  "music": [
+    { "id": "track_01", "title": "Злая", "file": "music/track_01.mp3" },
+    { "id": "track_02", "title": "Праздничный перезвон", "file": "music/track_02.mp3" },
+    { "id": "track_03", "title": "Голубой Дунай", "file": "music/track_03.mp3" },
+    { "id": "party", "title": "Дискотека гостей", "file": "music/party.mp3" }
+  ],
+  "sounds": {},
+  "memes": {},
+  "assets": {}
+}
